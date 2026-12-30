@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="196" viewBox="0 0 840 196" fill="none">
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="22" y="56" width="296" height="11" rx="5.5"/>
+    </clipPath>
+    <linearGradient id="areaFill" x1="720" y1="62" x2="720" y2="154" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="626" y1="100" x2="818" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT: Most Used Languages -->
+  <rect x="1" y="1" width="340" height="194" rx="16" fill="#160E24" stroke="#492B70" stroke-width="1.6"/>
+  <text x="22" y="34" fill="#F9A8D4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800">♡ Most Used Languages</text>
+
+  <g clip-path="url(#langBarClip)">
+    <rect x="22" y="56" width="145" height="11" fill="#F472B6"/>
+    <rect x="167" y="56" width="131" height="11" fill="#A855F7"/>
+    <rect x="298" y="56" width="15" height="11" fill="#E879F9"/>
+    <rect x="313" y="56" width="5" height="11" fill="#FDA4AF"/>
+  </g>
+
+  <!-- Language Legend (2 columns) -->
+  <circle cx="27" cy="92" r="4.5" fill="#F472B6"/>
+  <text x="38" y="96" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12">Jupyter <tspan fill="#C4B5FD" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">49.0%</tspan></text>
+
+  <circle cx="184" cy="92" r="4.5" fill="#A855F7"/>
+  <text x="195" y="96" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12">TypeScript <tspan fill="#C4B5FD" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">44.3%</tspan></text>
+
+  <circle cx="27" cy="122" r="4.5" fill="#E879F9"/>
+  <text x="38" y="126" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12">CSS <tspan fill="#C4B5FD" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">5.2%</tspan></text>
+
+  <circle cx="184" cy="122" r="4.5" fill="#FDA4AF"/>
+  <text x="195" y="126" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12">JavaScript <tspan fill="#C4B5FD" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">0.8%</tspan></text>
+
+  <circle cx="27" cy="152" r="4.5" fill="#FBCFE8"/>
+  <text x="38" y="156" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12">HTML <tspan fill="#C4B5FD" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">0.5%</tspan></text>
+
+  <circle cx="184" cy="152" r="4.5" fill="#C084FC"/>
+  <text x="195" y="156" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12">Python <tspan fill="#C4B5FD" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">0.2%</tspan></text>
+
+  <text x="22" y="180" fill="#A78BFA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2">computed across personal repos ✦</text>
+
+  <!-- RIGHT: Summary & Contribution Area Graph -->
+  <rect x="357" y="1" width="482" height="194" rx="16" fill="#160E24" stroke="#492B70" stroke-width="1.6"/>
+  <text x="378" y="34" fill="#F472B6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800">aditijha509 (Aditi Jha)</text>
+  <text x="818" y="33" text-anchor="end" fill="#C4B5FD" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">2026 contributions</text>
+
+  <text x="378" y="68" fill="#F472B6" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">◷</text>
+  <text x="398" y="68" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12">286 Contributions in 2026</text>
+
+  <text x="378" y="95" fill="#C084FC" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">▣</text>
+  <text x="398" y="95" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12">28 Public Repositories</text>
+
+  <text x="378" y="122" fill="#F472B6" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">♡</text>
+  <text x="398" y="122" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12">Joined GitHub Aug 2025</text>
+
+  <text x="378" y="149" fill="#C084FC" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">✉</text>
+  <text x="398" y="149" fill="#E9D5FF" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">aditijha509@gmail.com</text>
+
+  <!-- Area Graph Axes & Grid -->
+  <line x1="626" y1="64" x2="818" y2="64" stroke="#2D1B49" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="626" y1="94" x2="818" y2="94" stroke="#2D1B49" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="626" y1="124" x2="818" y2="124" stroke="#2D1B49" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="626" y1="154" x2="818" y2="154" stroke="#492B70" stroke-width="1.2"/>
+
+  <text x="618" y="67" text-anchor="end" fill="#8B6FB0" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">150</text>
+  <text x="618" y="112" text-anchor="end" fill="#8B6FB0" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">75</text>
+  <text x="618" y="156" text-anchor="end" fill="#8B6FB0" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9">0</text>
+
+  <!-- Area & Curve -->
+  <path d="M 626.0 154.0 C 634.7 154.0, 634.7 154.0, 643.5 154.0 C 652.2 154.0, 652.2 154.0, 660.9 154.0 C 669.6 154.0, 669.6 148.6, 678.4 148.6 C 687.1 148.6, 687.1 142.6, 695.8 142.6 C 704.5 142.6, 704.5 71.8, 713.3 71.8 C 722.0 71.8, 722.0 154.0, 730.7 154.0 C 739.5 154.0, 739.5 152.8, 748.2 152.8 C 756.9 152.8, 756.9 151.0, 765.6 151.0 C 774.4 151.0, 774.4 149.2, 783.1 149.2 C 791.8 149.2, 791.8 129.4, 800.5 129.4 C 809.3 129.4, 809.3 115.0, 818.0 115.0 L 818.0 154.0 L 626.0 154.0 Z" fill="url(#areaFill)"/>
+  <path d="M 626.0 154.0 C 634.7 154.0, 634.7 154.0, 643.5 154.0 C 652.2 154.0, 652.2 154.0, 660.9 154.0 C 669.6 154.0, 669.6 148.6, 678.4 148.6 C 687.1 148.6, 687.1 142.6, 695.8 142.6 C 704.5 142.6, 704.5 71.8, 713.3 71.8 C 722.0 71.8, 722.0 154.0, 730.7 154.0 C 739.5 154.0, 739.5 152.8, 748.2 152.8 C 756.9 152.8, 756.9 151.0, 765.6 151.0 C 774.4 151.0, 774.4 149.2, 783.1 149.2 C 791.8 149.2, 791.8 129.4, 800.5 129.4 C 809.3 129.4, 809.3 115.0, 818.0 115.0" fill="none" stroke="url(#lineGrad)" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Peak Jun & Dec dots -->
+  <circle cx="713.3" cy="71.8" r="3.2" fill="#FFF7FC" stroke="#EC4899" stroke-width="1.5"/>
+  <circle cx="818.0" cy="115.0" r="3.2" fill="#FFF7FC" stroke="#C084FC" stroke-width="1.5"/>
+
+  <!-- X-axis month labels -->
+  <text x="626" y="170" text-anchor="middle" fill="#A78BFA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Jan</text>
+  <text x="661" y="170" text-anchor="middle" fill="#A78BFA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Mar</text>
+  <text x="696" y="170" text-anchor="middle" fill="#A78BFA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">May</text>
+  <text x="731" y="170" text-anchor="middle" fill="#A78BFA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Jul</text>
+  <text x="766" y="170" text-anchor="middle" fill="#A78BFA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Sep</text>
+  <text x="815" y="170" text-anchor="middle" fill="#A78BFA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.2">Dec</text>
+</svg>

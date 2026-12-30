@@ -1,77 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="280" viewBox="0 0 840 280" fill="none">
   <defs>
-    <linearGradient id="heroBg" x1="0" y1="0" x2="840" y2="272" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FBCFE8"/>
-      <stop offset="52%" stop-color="#F5D0FE"/>
-      <stop offset="100%" stop-color="#E9D5FF"/>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="840" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFD9EC"/>
+      <stop offset="50%" stop-color="#F7D2FE"/>
+      <stop offset="100%" stop-color="#E7D1FF"/>
     </linearGradient>
-    <linearGradient id="titleBar" x1="28" y1="24" x2="558" y2="58" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#EC4899"/>
-      <stop offset="100%" stop-color="#9333EA"/>
+    <linearGradient id="titleBar" x1="28" y1="24" x2="554" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="55%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#A855F7"/>
     </linearGradient>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#E5A9E8" stroke-width="1" opacity="0.65"/>
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#EAAAE8" stroke-width="1" opacity="0.6"/>
+      <circle cx="14" cy="14" r="1.1" fill="#F472B6" opacity="0.22"/>
     </pattern>
     <clipPath id="heroClip">
-      <rect x="2" y="2" width="836" height="268" rx="18"/>
+      <rect x="2" y="2" width="836" height="276" rx="20"/>
     </clipPath>
     <clipPath id="winClip">
-      <rect x="28" y="24" width="530" height="222" rx="12"/>
+      <rect x="28" y="26" width="522" height="226" rx="14"/>
     </clipPath>
   </defs>
 
-  <rect x="2" y="2" width="836" height="268" rx="18" fill="url(#heroBg)" stroke="#260E37" stroke-width="2"/>
-  <rect x="2" y="2" width="836" height="268" rx="18" fill="url(#grid)" clip-path="url(#heroClip)"/>
+  <rect x="2" y="2" width="836" height="276" rx="20" fill="url(#heroBg)" stroke="#2D1042" stroke-width="2"/>
+  <rect x="2" y="2" width="836" height="276" rx="20" fill="url(#grid)" clip-path="url(#heroClip)"/>
 
-  <!-- Decorative sparkles -->
-  <path d="M584 228 L587 235 L594 238 L587 241 L584 248 L581 241 L574 238 L581 235 Z" fill="#EC4899" opacity="0.85"/>
-  <path d="M792 42 L794.5 48 L800.5 50.5 L794.5 53 L792 59 L789.5 53 L783.5 50.5 L789.5 48 Z" fill="#9333EA" opacity="0.8"/>
-  <circle cx="592" cy="40" r="3" fill="#FFF7FB" opacity="0.95"/>
+  <!-- Kawaii sparkles & hearts on backdrop -->
+  <path d="M582 232 L585 239 L592 242 L585 245 L582 252 L579 245 L572 242 L579 239 Z" fill="#EC4899" opacity="0.85"/>
+  <path d="M798 34 L800.5 40 L806.5 42.5 L800.5 45 L798 51 L795.5 45 L789.5 42.5 L795.5 40 Z" fill="#9333EA" opacity="0.85"/>
+  <path d="M604 34 L606 39 L611 41 L606 43 L604 48 L602 43 L597 41 L602 39 Z" fill="#FFF9FD" opacity="0.95"/>
+  <path d="M 798.0 243.5 C 796.4 242.4, 793.4 240.3, 793.4 238.2 C 793.4 236.2, 796.1 235.7, 798.0 238.2 C 799.9 235.7, 802.6 236.2, 802.6 238.2 C 802.6 240.3, 799.6 242.4, 798.0 243.5 Z" fill="#F472B6"/>
+  <circle cx="576" cy="90" r="3" fill="#FFF9FD" opacity="0.9"/>
 
-  <!-- Drop shadow -->
-  <rect x="34" y="30" width="530" height="222" rx="12" fill="#260E37"/>
+  <!-- Hard neubrutalist drop shadow -->
+  <rect x="34" y="32" width="522" height="226" rx="14" fill="#2D1042"/>
 
-  <!-- Retro OS Window -->
+  <!-- Retro Kawaii OS Window -->
   <g clip-path="url(#winClip)">
-    <rect x="28" y="24" width="530" height="222" fill="#FFF7FB"/>
-    <rect x="28" y="24" width="530" height="35" fill="url(#titleBar)"/>
-    <line x1="28" y1="59" x2="558" y2="59" stroke="#260E37" stroke-width="2"/>
+    <rect x="28" y="26" width="522" height="226" fill="#FFF7FC"/>
+    <rect x="28" y="26" width="522" height="36" fill="url(#titleBar)"/>
+    <line x1="28" y1="62" x2="550" y2="62" stroke="#2D1042" stroke-width="2"/>
   </g>
-  <rect x="28" y="24" width="530" height="222" rx="12" fill="none" stroke="#260E37" stroke-width="2"/>
+  <rect x="28" y="26" width="522" height="226" rx="14" fill="none" stroke="#2D1042" stroke-width="2"/>
 
-  <text x="44" y="46" fill="#FFF7FB" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">about-me.txt</text>
-  <rect x="527" y="31" width="20" height="20" rx="4" fill="#FFF7FB" stroke="#260E37" stroke-width="1.6"/>
-  <path d="M533 37 L541 45 M541 37 L533 45" stroke="#260E37" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="45" y="49" fill="#FFF7FC" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">✿ about-me.txt</text>
+  <!-- Kawaii heart + close window buttons -->
+  <rect x="494" y="34" width="20" height="20" rx="5" fill="#FCE7F3" stroke="#2D1042" stroke-width="1.5"/>
+  <path d="M 504.0 47.6 C 502.6 46.6, 499.9 44.8, 499.9 43.0 C 499.9 41.1, 502.3 40.7, 504.0 42.9 C 505.7 40.7, 508.1 41.1, 508.1 43.0 C 508.1 44.8, 505.4 46.6, 504.0 47.6 Z" fill="#EC4899"/>
+  <rect x="520" y="34" width="20" height="20" rx="5" fill="#FFF7FC" stroke="#2D1042" stroke-width="1.5"/>
+  <path d="M526 40 L534 48 M534 40 L526 48" stroke="#2D1042" stroke-width="1.8" stroke-linecap="round"/>
 
-  <text x="48" y="106" fill="#260E37" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-0.6">Aditi Jha</text>
-  <text x="49" y="133" fill="#9333EA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">CSE @ C.V. Raman Global University</text>
-  <text x="49" y="169" fill="#3B1A54" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.8">I build 3D web experiences, AI tools &amp;</text>
-  <text x="49" y="191" fill="#3B1A54" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.8">full-stack open-source software.</text>
+  <!-- Window Content -->
+  <text x="48" y="108" fill="#2D1042" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-0.6">Aditi Jha</text>
+  <path d="M 228.0 101.5 C 225.5 99.8, 220.8 96.5, 220.8 93.2 C 220.8 90.0, 225.0 89.2, 228.0 93.1 C 231.0 89.2, 235.2 90.0, 235.2 93.2 C 235.2 96.5, 230.5 99.8, 228.0 101.5 Z" fill="#EC4899"/>
+  <text x="49" y="136" fill="#9333EA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">CSE @ C.V. Raman Global University</text>
+  <text x="49" y="171" fill="#411C5E" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">Building dreamy 3D web worlds, AI tools &amp;</text>
+  <text x="49" y="193" fill="#411C5E" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">open-source magic in Python &amp; TypeScript.</text>
 
-  <rect x="49" y="209" width="262" height="23" rx="6" fill="#FCE7F3" stroke="#F472B6" stroke-width="1.2"/>
-  <text x="60" y="224.5" fill="#9D174D" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">✦ 47 public PRs · Web, ML &amp; OSS</text>
+  <!-- Kawaii status pill -->
+  <rect x="49" y="212" width="286" height="24" rx="12" fill="#FCE7F3" stroke="#F472B6" stroke-width="1.4"/>
+  <text x="63" y="228" fill="#9D174D" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">♡ 47 public PRs · web, ML &amp; OSS ✿</text>
 
-  <!-- Desktop Folder 1: eSim-Cloud (Rose Pink) -->
-  <g transform="translate(658, 36)">
-    <path d="M5 10 L30 10 L37 18 L81 18 Q85 18 85 22 L85 68 Q85 72 81 72 L5 72 Q1 72 1 68 L1 14 Q1 10 5 10 Z" transform="translate(3,3)" fill="#260E37" opacity="0.28"/>
-    <path d="M4 8 L28 8 L35 16 L79 16 Q83 16 83 20 L83 64 Q83 68 79 68 L4 68 Q0 68 0 64 L0 12 Q0 8 4 8 Z" fill="#F472B6" stroke="#260E37" stroke-width="2"/>
-    <rect x="0" y="22" width="83" height="46" rx="5" fill="#FBCFE8" stroke="#260E37" stroke-width="2"/>
-    <line x1="7" y1="29" x2="48" y2="29" stroke="#FFF7FB" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
-    <text x="41.5" y="88" text-anchor="middle" fill="#260E37" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">eSim-Cloud</text>
+  <!-- Kawaii Mascot peeking at bottom-center-right -->
+  <g transform="translate(568, 174)">
+    <!-- Soft shadow -->
+    <ellipse cx="36" cy="57" rx="24" ry="5" fill="#2D1042" opacity="0.18"/>
+    <!-- Left & Right Ears -->
+    <path d="M14 26 L10 5 Q10 2 14 4 L29 17 Z" fill="#FFF9FD" stroke="#2D1042" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M58 26 L62 5 Q62 2 58 4 L43 17 Z" fill="#FFF9FD" stroke="#2D1042" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M15 22 L13 9 L25 18 Z" fill="#F9A8D4"/>
+    <path d="M57 22 L59 9 L47 18 Z" fill="#F9A8D4"/>
+    <!-- Head -->
+    <rect x="10" y="15" width="52" height="40" rx="20" fill="#FFF9FD" stroke="#2D1042" stroke-width="2"/>
+    <!-- Cute Ribbon Bow on right ear -->
+    <g transform="translate(47, 10) rotate(14)">
+      <ellipse cx="0" cy="4" rx="5.5" ry="3.5" fill="#EC4899" stroke="#2D1042" stroke-width="1.4"/>
+      <ellipse cx="10" cy="4" rx="5.5" ry="3.5" fill="#EC4899" stroke="#2D1042" stroke-width="1.4"/>
+      <circle cx="5" cy="4" r="2.6" fill="#FBCFE8" stroke="#2D1042" stroke-width="1.3"/>
+    </g>
+    <!-- Eyes with kawaii sparkle catchlights -->
+    <circle cx="25.5" cy="34" r="3.2" fill="#2D1042"/>
+    <circle cx="24.5" cy="32.8" r="1.1" fill="#FFFFFF"/>
+    <circle cx="46.5" cy="34" r="3.2" fill="#2D1042"/>
+    <circle cx="45.5" cy="32.8" r="1.1" fill="#FFFFFF"/>
+    <!-- Rosy cheeks -->
+    <ellipse cx="19" cy="40" rx="4.6" ry="2.6" fill="#FDA4AF" opacity="0.85"/>
+    <ellipse cx="53" cy="40" rx="4.6" ry="2.6" fill="#FDA4AF" opacity="0.85"/>
+    <!-- Tiny w mouth + nose -->
+    <ellipse cx="36" cy="36.5" rx="1.8" ry="1.2" fill="#F472B6"/>
+    <path d="M31.5 39.5 Q33.8 42.5 36 39.5 Q38.2 42.5 40.5 39.5" fill="none" stroke="#2D1042" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Floating tiny heart -->
+    <path d="M 70.0 15.3 C 68.5 14.2, 65.7 12.3, 65.7 10.3 C 65.7 8.4, 68.2 7.9, 70.0 10.3 C 71.8 7.9, 74.3 8.4, 74.3 10.3 C 74.3 12.3, 71.5 14.2, 70.0 15.3 Z" fill="#EC4899"/>
+  </g>
+
+  <!-- Desktop Folder 1: eSim-Cloud (Strawberry Pink) -->
+  <g transform="translate(674, 34)">
+    <path d="M5 10 L30 10 L37 18 L81 18 Q85 18 85 22 L85 68 Q85 72 81 72 L5 72 Q1 72 1 68 L1 14 Q1 10 5 10 Z" transform="translate(3,3)" fill="#2D1042" opacity="0.25"/>
+    <path d="M4 8 L28 8 L35 16 L79 16 Q83 16 83 20 L83 64 Q83 68 79 68 L4 68 Q0 68 0 64 L0 12 Q0 8 4 8 Z" fill="#F472B6" stroke="#2D1042" stroke-width="2"/>
+    <rect x="0" y="22" width="83" height="46" rx="7" fill="#FBCFE8" stroke="#2D1042" stroke-width="2"/>
+    <path d="M 41.5 50.1 C 39.2 48.5, 34.8 45.5, 34.8 42.5 C 34.8 39.5, 38.7 38.8, 41.5 42.4 C 44.3 38.8, 48.2 39.5, 48.2 42.5 C 48.2 45.5, 43.8 48.5, 41.5 50.1 Z" fill="#FFF7FC"/>
+    <text x="41.5" y="88" text-anchor="middle" fill="#2D1042" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">♡ eSim-Cloud</text>
   </g>
 
   <!-- Desktop Folder 2: Elysium (Lilac Purple) -->
-  <g transform="translate(658, 150)">
-    <path d="M5 10 L30 10 L37 18 L81 18 Q85 18 85 22 L85 68 Q85 72 81 72 L5 72 Q1 72 1 68 L1 14 Q1 10 5 10 Z" transform="translate(3,3)" fill="#260E37" opacity="0.28"/>
-    <path d="M4 8 L28 8 L35 16 L79 16 Q83 16 83 20 L83 64 Q83 68 79 68 L4 68 Q0 68 0 64 L0 12 Q0 8 4 8 Z" fill="#C084FC" stroke="#260E37" stroke-width="2"/>
-    <rect x="0" y="22" width="83" height="46" rx="5" fill="#E9D5FF" stroke="#260E37" stroke-width="2"/>
-    <line x1="7" y1="29" x2="48" y2="29" stroke="#FFF7FB" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
-    <text x="41.5" y="88" text-anchor="middle" fill="#260E37" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">Elysium</text>
+  <g transform="translate(674, 152)">
+    <path d="M5 10 L30 10 L37 18 L81 18 Q85 18 85 22 L85 68 Q85 72 81 72 L5 72 Q1 72 1 68 L1 14 Q1 10 5 10 Z" transform="translate(3,3)" fill="#2D1042" opacity="0.25"/>
+    <path d="M4 8 L28 8 L35 16 L79 16 Q83 16 83 20 L83 64 Q83 68 79 68 L4 68 Q0 68 0 64 L0 12 Q0 8 4 8 Z" fill="#C084FC" stroke="#2D1042" stroke-width="2"/>
+    <rect x="0" y="22" width="83" height="46" rx="7" fill="#E9D5FF" stroke="#2D1042" stroke-width="2"/>
+    <path d="M41.5 36 L44 42.5 L50.5 45 L44 47.5 L41.5 54 L39 47.5 L32.5 45 L39 42.5 Z" fill="#FFF7FC"/>
+    <text x="41.5" y="88" text-anchor="middle" fill="#2D1042" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">✦ Elysium</text>
   </g>
 
   <!-- Hover cursor -->
-  <g transform="translate(658, 66)">
-    <path d="M2 2 L2 32 L10 24 L16 36 L21 33.5 L15 21.5 L25 21.5 Z" transform="translate(2,2)" fill="#260E37" opacity="0.45"/>
-    <path d="M0 0 L0 30 L8 22 L14 34 L19 31.5 L13 19.5 L23 19.5 Z" fill="#FFF7FB" stroke="#260E37" stroke-width="2" stroke-linejoin="round"/>
+  <g transform="translate(672, 65)">
+    <path d="M2 2 L2 30 L9.5 22.5 L15 33.5 L19.5 31.2 L14 20 L23.5 20 Z" transform="translate(2,2)" fill="#2D1042" opacity="0.4"/>
+    <path d="M0 0 L0 28 L7.5 20.5 L13 31.5 L17.5 29.2 L12 18 L21.5 18 Z" fill="#FFF9FD" stroke="#2D1042" stroke-width="2" stroke-linejoin="round"/>
   </g>
 </svg>

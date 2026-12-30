@@ -2,14 +2,12 @@
   <defs>
     <linearGradient id="secBar" x1="0" y1="0" x2="840" y2="46" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#E9D5FF"/>
-      <stop offset="100%" stop-color="#FBCFE8"/>
+      <stop offset="100%" stop-color="#FFD9EC"/>
     </linearGradient>
   </defs>
-  <rect x="3" y="3" width="836" height="40" rx="12" fill="#260E37"/>
-  <rect x="1" y="1" width="836" height="40" rx="12" fill="url(#secBar)" stroke="#260E37" stroke-width="1.6"/>
-  <g transform="translate(19, 11)">
-    <path d="M11 0 L13.8 7.2 L21 10 L13.8 12.8 L11 20 L8.2 12.8 L1 10 L8.2 7.2 Z" fill="#EC4899" stroke="#260E37" stroke-width="1.5" stroke-linejoin="round"/>
-  </g>
-  <text x="52" y="26.5" fill="#260E37" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800">Featured Builds</text>
-  <text x="818" y="26" text-anchor="end" fill="#6B21A8" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">04 shipped</text>
+  <rect x="3" y="3" width="836" height="40" rx="14" fill="#2D1042"/>
+  <rect x="1" y="1" width="836" height="40" rx="14" fill="url(#secBar)" stroke="#2D1042" stroke-width="1.6"/>
+  <text x="20" y="26.5" fill="#BE185D" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="800">✦</text>
+  <text x="44" y="26.5" fill="#2D1042" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="800">Featured Builds</text>
+  <text x="816" y="26" text-anchor="end" fill="#6B21A8" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">04 shipped</text>
 </svg>

@@ -5,7 +5,7 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/aditi-566b08366"><img src="./assets/pill-linkedin.svg" alt="LinkedIn" width="122" height="38" /></a>&nbsp;<a href="mailto:aditijha509@gmail.com"><img src="./assets/pill-email.svg" alt="Email" width="98" height="38" /></a>&nbsp;<a href="https://cgumun-2.vercel.app/"><img src="./assets/pill-mun.svg" alt="CGU MUN" width="124" height="38" /></a>&nbsp;<a href="https://github.com/pulls?q=is%3Apr+author%3Aaditijha509"><img src="./assets/pill-oss.svg" alt="Open Source PRs" width="144" height="38" /></a>
+  <a href="https://www.linkedin.com/in/aditi-566b08366"><img src="./assets/pill-linkedin.svg" alt="LinkedIn" width="128" height="38" /></a>&nbsp;<a href="mailto:aditijha509@gmail.com"><img src="./assets/pill-email.svg" alt="Email" width="106" height="38" /></a>&nbsp;<a href="https://cgumun-2.vercel.app/"><img src="./assets/pill-mun.svg" alt="CGU MUN" width="132" height="38" /></a>&nbsp;<a href="https://github.com/pulls?q=is%3Apr+author%3Aaditijha509"><img src="./assets/pill-oss.svg" alt="Open Source PRs" width="152" height="38" /></a>
 </p>
 
 <p>
@@ -33,7 +33,19 @@
 </p>
 
 <p>
-  <img src="./assets/footer.svg" alt="Footer status" width="840" />
+  <img src="./assets/section-stats.svg" alt="GitHub Stats and Streaks" width="840" />
+</p>
+
+<p>
+  <img src="./assets/stats-top.svg" alt="GitHub Streak and Stats" width="840" />
+</p>
+
+<p>
+  <img src="./assets/stats-bottom.svg" alt="Most Used Languages and Contribution Graph" width="840" />
+</p>
+
+<p>
+  <img src="./assets/footer.svg" alt="Footer wave" width="840" />
 </p>
 
 </div>

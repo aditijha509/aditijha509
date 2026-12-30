@@ -1,32 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="136" viewBox="0 0 840 136" fill="none">
   <defs>
     <clipPath id="expLeft">
-      <rect x="1" y="1" width="410" height="134" rx="14"/>
+      <rect x="1" y="1" width="410" height="134" rx="16"/>
     </clipPath>
     <clipPath id="expRight">
-      <rect x="429" y="1" width="410" height="134" rx="14"/>
+      <rect x="429" y="1" width="410" height="134" rx="16"/>
     </clipPath>
   </defs>
 
-  <!-- Left Experience Card -->
+  <!-- Left Experience Card: FOSSEE eSim-Cloud only -->
   <g clip-path="url(#expLeft)">
-    <rect x="1" y="1" width="410" height="134" fill="#150E21"/>
-    <rect x="1" y="1" width="410" height="4" fill="#EC4899"/>
+    <rect x="1" y="1" width="410" height="134" fill="#160E24"/>
+    <rect x="1" y="1" width="410" height="4" fill="#F472B6"/>
   </g>
-  <rect x="1" y="1" width="410" height="134" rx="14" fill="none" stroke="#3E2661" stroke-width="1.6"/>
-  <text x="24" y="35" fill="#F472B6" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Nov – Dec 2026</text>
-  <text x="24" y="65" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19.5" font-weight="800">FOSSEE · eSim-Cloud &amp; Osdag</text>
+  <rect x="1" y="1" width="410" height="134" rx="16" fill="none" stroke="#492B70" stroke-width="1.6"/>
+  <text x="24" y="35" fill="#F472B6" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Dec 2026</text>
+  <path d="M 382.0 34.4 C 380.0 33.0, 376.2 30.4, 376.2 27.8 C 376.2 25.2, 379.6 24.6, 382.0 27.7 C 384.4 24.6, 387.8 25.2, 387.8 27.8 C 387.8 30.4, 384.0 33.0, 382.0 34.4 Z" fill="#F472B6"/>
+  <text x="24" y="65" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19.5" font-weight="800">FOSSEE · eSim-Cloud</text>
   <text x="24" y="90" fill="#E9D5FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5">Open Source Contributor (React &amp; Django)</text>
-  <text x="24" y="116" fill="#A78BFA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">SPICE Model Editor PR #61 · LaTeX reporting PRs</text>
+  <text x="24" y="116" fill="#C084FC" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">SPICE Model Editor PR #61 · +1,867 lines</text>
 
   <!-- Right Experience Card -->
   <g clip-path="url(#expRight)">
-    <rect x="429" y="1" width="410" height="134" fill="#150E21"/>
-    <rect x="429" y="1" width="410" height="4" fill="#A855F7"/>
+    <rect x="429" y="1" width="410" height="134" fill="#160E24"/>
+    <rect x="429" y="1" width="410" height="4" fill="#C084FC"/>
   </g>
-  <rect x="429" y="1" width="410" height="134" rx="14" fill="none" stroke="#3E2661" stroke-width="1.6"/>
+  <rect x="429" y="1" width="410" height="134" rx="16" fill="none" stroke="#492B70" stroke-width="1.6"/>
   <text x="452" y="35" fill="#C084FC" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">2025 – 2026</text>
+  <path d="M810 23 L812 28 L817 30 L812 32 L810 37 L808 32 L803 30 L808 28 Z" fill="#C084FC"/>
   <text x="452" y="65" fill="#FFF5FB" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19.5" font-weight="800">Litfest &amp; CGU MUN</text>
   <text x="452" y="90" fill="#E9D5FF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5">Full-Stack &amp; 3D Web Developer</text>
-  <text x="452" y="116" fill="#A78BFA" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Next.js 15 · Three.js · GSAP · Gemini AI</text>
+  <text x="452" y="116" fill="#C084FC" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Next.js 15 · Three.js · GSAP · Gemini AI</text>
 </svg>
